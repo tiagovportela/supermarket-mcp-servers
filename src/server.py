@@ -83,9 +83,6 @@ def list_stores() -> str:
   URL: https://www.aldi.pt
   Supports: search by name, search by brand
 
-- pingodoce
-  URL: https://www.pingodoce.pt
-  Supports: search by brand only
 """
 
 
